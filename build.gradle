@@ -84,6 +84,9 @@ repositories {
     maven {
         name = 'Registrate'
         url = 'https://maven.ithundxr.dev/mirror'
+        content {
+            includeGroup 'com.tterrag.registrate'
+        }
     }
     maven {
         name = 'Modrinth'
